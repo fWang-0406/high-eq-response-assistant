@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { MessageSquare, Upload, History, Home as HomeIcon, LogIn, LogOut, User } from 'lucide-react'
+import { MessageSquare, Upload, History, Home as HomeIcon, LogIn, LogOut } from 'lucide-react'
 import { clsx } from 'clsx'
 import { useAuthStore } from '../store/useAuthStore'
 

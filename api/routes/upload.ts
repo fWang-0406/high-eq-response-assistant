@@ -3,7 +3,7 @@ import multer from 'multer'
 import { parse } from 'csv-parse/sync'
 import fs from 'fs'
 import path from 'path'
-import { openai, hasLLM, modelName, visionClient, visionModelName } from '../lib/llm'
+import { openai, hasLLM, visionClient, visionModelName } from '../lib/llm'
 
 const router = Router()
 // Increase limit for image uploads

@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
-import { MessageCircle, Heart, Zap, Shield } from 'lucide-react'
+import { MessageCircle, Heart, Zap } from 'lucide-react'
 
 export default function Home() {
   return (

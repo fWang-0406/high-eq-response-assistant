@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { Upload as UploadIcon, FileText, Loader2, Info, HelpCircle, Image as ImageIcon, X } from 'lucide-react'
+import { FileText, Loader2, Info, HelpCircle, Image as ImageIcon, X } from 'lucide-react'
 import { useAppStore } from '../store/useAppStore'
 import { useAuthStore } from '../store/useAuthStore'
 
@@ -13,7 +13,6 @@ export default function Upload() {
   const [files, setFiles] = useState<File[]>([]) // Changed from FileList to File[] for easier manipulation
   const [isUploading, setIsUploading] = useState(false)
   const [relationshipType, setRelationshipType] = useState('friend')
-  const [customRelationship, setCustomRelationship] = useState('')
   const [intimacy, setIntimacy] = useState('neutral')
   const [intent, setIntent] = useState('')
   const [tone, setTone] = useState('friendly')
