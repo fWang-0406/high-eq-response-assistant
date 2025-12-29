@@ -75,7 +75,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
 
       <footer className="bg-white border-t border-slate-200 py-6">
         <div className="max-w-5xl mx-auto px-4 text-center text-slate-500 text-sm">
-          © {new Date().getFullYear()} High EQ Response System. All rights reserved.
+          © {new Date().getFullYear()} EQ Response. All rights reserved.
         </div>
       </footer>
     </div>
